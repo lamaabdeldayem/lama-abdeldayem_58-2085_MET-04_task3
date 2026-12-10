@@ -3,7 +3,7 @@
 CSEN1095 Data Engineering · W26
 
 - **Name:** Lama
-- **ID:** _your ID_
+- **ID:** 58-2085
 
 `task3.ipynb` answers the clubs' five questions about their ticket bookings with pandas and Plotly: one chart and one or two sentences per question. Revenue is the sum of `total` over confirmed bookings; cancelled bookings are left out everywhere.
 
